@@ -74,7 +74,7 @@ Then open http://localhost:8000.
 
 - **Website copy:** `index.html`.
 - **Terminal files and contact links:** the top of `terminal.js`.
-- **Résumé:** replace `assets/Pranshu-Kumar-Resume.pdf`.
+- **Résumé:** replace `assets/resume.pdf`.
 
 ## Deploying
 
