@@ -220,7 +220,7 @@ function exec(raw, cwd) {
     case 'clear': return { clear: true, cwd };
     case 'pwd': return same([{ text: '/' + cwd.join('/') }]);
     case 'whoami': return same([{ text: 'pranshu: Software Developer focused on backend systems, AI applications and full-stack development. B.Tech CSE @ Parul University + BS Data Science @ IIT Madras.' }]);
-    case 'resume': open('assets/Pranshu-Kumar-Resume.pdf'); return same([{ text: '📄 Opening résumé...', type: 'hi' }, { text: 'assets/Pranshu-Kumar-Resume.pdf', type: 'link', href: 'assets/Pranshu-Kumar-Resume.pdf' }]);
+    case 'resume': open('assets/resume.pdf'); return same([{ text: '📄 Opening résumé...', type: 'hi' }, { text: 'assets/Pranshu-Kumar-Resume.pdf', type: 'link', href: 'assets/resume.pdf' }]);
     case 'github': open(GITHUB); return same([{ text: '🐙 Opening GitHub profile...', type: 'hi' }, { text: GITHUB, type: 'link', href: GITHUB }]);
     case 'linkedin': open(LINKEDIN); return same([{ text: '💼 Opening LinkedIn profile...', type: 'hi' }, { text: LINKEDIN, type: 'link', href: LINKEDIN }]);
     case 'email': return same([{ text: `📧 ${EMAIL}`, type: 'link', href: `mailto:${EMAIL}` }]);
