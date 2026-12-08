@@ -1,86 +1,198 @@
 # Pranshu Kumar — Portfolio
 
-**Live:** https://gouravv015.github.io/pranshu-portfolio/
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Site-111111?style=for-the-badge&logo=github&logoColor=white)](https://pranshu936.github.io/portfolio/)
+[![HTML](https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/docs/Web/JavaScript)
 
-A portfolio for **Pranshu Kumar**, Software Engineer. Visitors first pick how to explore it:
+A cinematic personal portfolio for **Pranshu Kumar** — Software Engineer, backend builder, and AI application developer.
 
-- **01 — Website:** a cinematic, scroll-driven portfolio.
-- **02 — Terminal:** a developer terminal. Boot it by clicking a 3D 1980s-style laptop, then explore Pranshu's résumé with `ls`, `cd` and `cat`.
+**[Explore the live website →](https://pranshu936.github.io/portfolio/)**
 
-It's built with plain HTML, CSS and JavaScript modules, with no framework and no build step.
-
-Designed and developed by **Gourav**.
+The experience combines a scroll-driven visual portfolio with an interactive developer terminal, letting visitors explore the work in the format that feels right to them.
 
 ---
 
-## What's inside
+## Choose Your Experience
 
-| Part | What it does | Code |
-|---|---|---|
-| **Choose your experience** | The opening screen. The PK-1100, an original 3D laptop, powers on, and your real keyboard types on its screen. | `main.js`, `laptop.js`, `crack.js` |
-| **Hero** | A full-screen shader of flowing blue "silk" light that bends toward the cursor. | `hero-gl.js` |
-| **Character** | Pranshu as a jelly character you can grab and stretch. He springs back, and his face reacts. | `character.js` |
-| **About / Experience / Work** | Scroll-choreographed sections with split-text headings and project cards. | `main.js`, `styles.css` |
-| **Toolbox** | Throwable skill blocks with real physics. matter.js loads only when you get close. | `main.js` |
-| **Contact** | Closing call to action and links. | `index.html` |
-| **Sound** | Optional generative ambient sound and chimes. It's created only after you switch it on. | `audio.js` |
-| **Terminal** | A tiny virtual filesystem built from the résumé, as a separate page. | `terminal.html`, `terminal.js`, `terminal.css` |
+### 01 — Visual Portfolio
 
-## Tech
+A richly animated website featuring:
 
-- **GSAP 3.12 + ScrollTrigger:** scroll choreography.
-- **Lenis:** the only smooth-scroll engine, wired into ScrollTrigger.
-- **three.js 0.160:** the hero shader, the character and the laptop.
-- **matter.js 0.19:** the toolbox physics, loaded on demand.
-- **Web Audio API:** generative sound, opt-in.
+- Scroll-linked section transitions
+- A fluid WebGL hero
+- An interactive 3D character
+- 3D laptop and terminal transition
+- Project showcase ring
+- Physics-powered technical skill toolbox
+- Ambient, opt-in Web Audio
+- Responsive navigation and reduced-motion support
 
-All libraries load from a CDN.
+### 02 — Developer Terminal
 
-### Accessibility and performance
+Boot the PK-1100 laptop and explore Pranshu's profile through a custom terminal interface.
 
-- Respects `prefers-reduced-motion`.
-- If GSAP fails to load, a complete static page is shown.
-- WebGL canvases cap their pixel ratio and pause when off-screen or the tab is hidden.
-- If WebGL isn't available, a CSS poster image stays in its place.
-
-## Project structure
-
-```
-index.html      the portfolio: choice screen and every section
-styles.css      portfolio styles
-main.js         smooth scroll, choice screen, section motion, toolbox physics
-hero-gl.js      hero light-field shader
-character.js    the jelly character
-laptop.js       the 3D laptop on the choice screen
-crack.js        the cracked-LCD effect on the laptop screen
-audio.js        ambient sound
-terminal.html   the developer terminal page
-terminal.js     terminal commands and virtual filesystem
-terminal.css    terminal styles
-assets/         images, résumé PDF, social preview image
+```text
+ls
+cd projects
+cat
+resume
+github
+linkedin
+help
 ```
 
-## Run it locally
+The terminal includes a virtual résumé-based filesystem and quick commands for the portfolio's important links.
 
-Serve the folder with any static server, for example:
+---
+
+## About
+
+Pranshu is studying:
+
+- **B.Tech in Computer Science** at Parul University
+- **BS in Data Science** at IIT Madras
+
+His work sits at the intersection of **backend systems, AI applications, RAG pipelines, and full-stack development** — with particular experience building secure MCP integrations and connecting AI agents to real-world tools.
+
+---
+
+## Highlights
+
+| Metric | Value |
+| --- | ---: |
+| B.Tech CGPA | 8.54 |
+| IIT Madras CGPA | 7.04 |
+| DSA problems solved | 1400+ |
+| Projects worked on | 60+ |
+
+---
+
+## Featured Work
+
+- **Pandas Docs Assistant** — RAG chatbot using FAISS, QLoRA fine-tuned Mistral-7B, and Gradio
+- **vsf-mcp** — MCP server for authenticated ServiceNow VSF access using OAuth 2.0 and PKCE
+- **Brain OS** — AI knowledge and memory system with semantic search and contextual retrieval
+- **Study Room** — Real-time study platform built with Django and SQLite
+- **Agentic SDLC** — AI-assisted test generation, coverage estimation, scans, and test-data workflows
+
+---
+
+## Technology Toolbox
+
+**Languages**
+
+`Python` `Java` `C++` `C` `JavaScript` `HTML & CSS`
+
+**Frameworks**
+
+`FastAPI` `Django` `Flask` `Gradio`
+
+**AI & Data**
+
+`MCP` `RAG` `FAISS` `QLoRA` `PyTorch` `scikit-learn` `Pandas` `NumPy` `Matplotlib`
+
+**Databases & Tools**
+
+`PostgreSQL` `MySQL` `MongoDB` `SQLite` `Jupyter` `OAuth 2.0`
+
+---
+
+## Built With
+
+- **HTML5, CSS3, and modern JavaScript**
+- **GSAP + ScrollTrigger** for timeline and scroll choreography
+- **Lenis** for smooth scrolling
+- **Three.js** for the WebGL scenes and 3D elements
+- **Matter.js** for interactive physics
+- **Web Audio API** for optional generative ambience
+- **Web3Forms** for the contact form
+
+All third-party libraries are loaded from CDNs. The site has no framework or build step.
+
+---
+
+## Run Locally
+
+Clone the repository:
 
 ```bash
-python -m http.server 8000
+git clone https://github.com/Pranshu936/portfolio.git
+cd portfolio
 ```
 
-Then open http://localhost:8000.
+Start a local static server:
 
-## Editing content
+```bash
+python3 -m http.server 8000
+```
 
-- **Website copy:** `index.html`.
-- **Terminal files and contact links:** the top of `terminal.js`.
-- **Résumé:** replace `assets/resume.pdf`.
+Open [http://localhost:8000](http://localhost:8000) in your browser.
 
-## Deploying
+---
 
-GitHub Pages serves the `main` branch root. Push to `main` and the site updates in a minute or two.
+## Project Structure
 
-## Credits
+```text
+.
+├── index.html       Main visual portfolio
+├── styles.css       Portfolio layout and animations
+├── main.js          Navigation, motion, and section behavior
+├── hero-gl.js       WebGL hero shader
+├── character.js     Interactive 3D character
+├── laptop.js        3D laptop experience
+├── crack.js         Laptop-screen crack effect
+├── audio.js         Generative ambient audio
+├── terminal.html    Developer terminal page
+├── terminal.js      Terminal commands and virtual filesystem
+├── terminal.css     Terminal styling
+└── assets/          Images, social preview, and resume.pdf
+```
 
-- GSAP, Lenis, three.js and matter.js belong to their respective authors.
-- Content comes from Pranshu's résumé.
+---
+
+## Deployment
+
+The portfolio is deployed with **GitHub Pages** from the `main` branch.
+
+After pushing changes:
+
+```bash
+git add .
+git commit -m "Update portfolio"
+git push origin main
+```
+
+GitHub Pages will publish the updated site at:
+
+**https://pranshu936.github.io/portfolio/**
+
+---
+
+## Editing
+
+- Update portfolio copy and links in `index.html`
+- Update terminal commands and profile files in `terminal.js`
+- Replace the downloadable résumé at `assets/resume.pdf`
+- Update styles in `styles.css` and `terminal.css`
+- Add or adjust scroll and interaction behavior in `main.js`
+
+---
+
+## Accessibility & Performance
+
+- Honors `prefers-reduced-motion`
+- Includes keyboard and skip-navigation support
+- Provides a static fallback when JavaScript or GSAP is unavailable
+- Uses CSS poster fallbacks when WebGL is unavailable
+- Caps WebGL pixel ratios and pauses off-screen or hidden-tab canvases
+- Lazy-loads portfolio images
+
+---
+
+## Connect
+
+- **Portfolio:** [pranshu936.github.io/portfolio](https://pranshu936.github.io/portfolio/)
+- **GitHub:** [@Pranshu936](https://github.com/Pranshu936)
+- **LinkedIn:** [pranshu-kumar-iitm](https://www.linkedin.com/in/pranshu-kumar-iitm)
+- **Email:** [ipranshukumar26@gmail.com](mailto:ipranshukumar26@gmail.com)
