@@ -313,7 +313,7 @@ addEventListener('resize', () => { if (!lap.hidden) paintCrack(); });
 async function openLap(from) {
   lapFrom = from;
   lenis?.stop();
-  lapFrame.src = 'terminal.html?v=3#lcd'; // a fresh boot every time you open it
+  lapFrame.src = 'terminal.html?v=4#lcd'; // a fresh boot every time you open it
   lap.hidden = false;
   paintCrack();
   if (!reduce) {
