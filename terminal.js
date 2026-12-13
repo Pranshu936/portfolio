@@ -88,7 +88,7 @@ ${group('Tools', ['VS Code • Jupyter • Colab • PyCharm • Anaconda'])}`) 
   contextual memory, document understanding, automatic
   summaries and knowledge linking.
 
-  Code: ${GITHUB}/BrainOS`),
+  Code: ${GITHUB}/BRAIN_OS`),
     'study-room.txt': file(`${box('Study Room')}
   Tech Stack:  Python, Django, SQLite
 
